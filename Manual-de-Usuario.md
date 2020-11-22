@@ -3,8 +3,8 @@ Para jugar a nuestro buscaminas seguiremos los siguientes pasos
 1. Tenemos que abrir la terminal del ordenador (Windows+r) escribir cmd y darle a aceptar
 2. Ir a la localización del archivo Buscaminas.jar
 3. Escribir java -jar Buscaminas.jar
-***
-![](https://github.com/Javierboni/3-Base-Buscaminas-Github/blob/master/img/InterfazBuscaminas.PNG)
+
+![](https://github.com/Javierboni/3-Base-Buscaminas-Github/blob/master/img/comandos.PNG)
 ***
 ### Para jugar al Buscaminas
 Para jugar tendremos que ir pulsando en las celdas intentando no abrir una que sea una mina. Cada vez que abres una celda se muestra el numero de minas que hay alrededor de forma que si esa casilla tiene 2 minas alrededor te mostrara un _"2"_ al abrir la casilla.
