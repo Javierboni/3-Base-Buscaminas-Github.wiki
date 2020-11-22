@@ -51,7 +51,7 @@ Ahora recomiendo cambiar el nombre del fichero a ``Buscaminas.jar``
 
 ## Cómo ejecutar el Buscaminas
 
-Una vez extraido nuestroejecutable . jar lo único que nos queda para ejecutarlo es escribir estos dos códigos en la ventana de comandos de Windows que encontrareis pulsando el botón Home y escribiendo cmd o Símbolo del sistema y lo tendréis listo para su uso:
+Una vez extraído nuestro ejecutable . jar lo único que nos queda para ejecutarlo es escribir estos dos códigos en la ventana de comandos de Windows que encontrareis pulsando el botón Home y escribiendo cmd o Símbolo del sistema y lo tendréis listo para su uso:
 
     cd Desktop
 
