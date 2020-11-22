@@ -5,6 +5,6 @@
 **Curso:** 2020/2021
 
 ***
-![](https://github.com/Javierboni/3-Base-Buscaminas-Github/blob/master/img/InterfazBuscaminas.PNG)
+![](https://github.com/Javierboni/3-Base-Buscaminas-Github/blob/master/src/img/InterfazBuscaminas.PNG)
 
 ***
