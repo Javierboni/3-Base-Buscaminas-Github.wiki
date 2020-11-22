@@ -1,4 +1,4 @@
-![](https://github.com/Javierboni/3-Base-Buscaminas-Github/blob/master/img/tazaJava.PNG)
+![](https://github.com/Javierboni/3-Base-Buscaminas-Github/blob/master/src/img/tazaJava.PNG)
 
 
 * [Manual de Instalación](https://github.com/Javierboni/3-Base-Buscaminas-Github/wiki/Manual-de-Instalaci%C3%B3n)
