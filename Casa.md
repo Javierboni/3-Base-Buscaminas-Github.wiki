@@ -1,6 +1,3 @@
-
-***
-
 ***
 
 # Buscaminas de Javier Bonifacio Hernández
