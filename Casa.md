@@ -1,8 +1,4 @@
-***
-
 # Buscaminas de Javier Bonifacio Hernández
-
-***
 
 **Fecha: 22** de noviembre de 2020
 
