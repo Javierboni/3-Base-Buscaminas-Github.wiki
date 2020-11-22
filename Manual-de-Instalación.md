@@ -41,7 +41,7 @@ Luego en la pestaña de "Java Dependences" o "Java Project" según la versión a
 
     buscaminas/Referenced Libraries
 
-![Librerias](https://github.com/Javierboni/3-Base-Buscaminas-Github/blob/master/img/Libreria.PNG)
+![Librerias](https://github.com/Javierboni/3-Base-Buscaminas-Github/blob/master/src/img/Libreria.PNG)
 
 Una vez encontrado, pulsamos en el boton "+" y importamos la librería que hemos guardado en la carpeta "lib/" y volvemos a realizar el proceso anterior, de esta forma es posible que funcione el proceso
 
